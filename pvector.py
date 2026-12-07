@@ -105,6 +105,16 @@ class PVector():
         
 # -- /neu 19.11.18 -- #
 
+# -- neu 7.12.26 -- #
+
+    def __rsub__(other, self):
+        x = other.x - self.x
+        y = other.y - self.y
+        result = PVector2(x, y)
+        return result
+
+# -- /neu 7.12.26 -- #
+
 # -- neu 23.11.18 -- #
 
     @classmethod
